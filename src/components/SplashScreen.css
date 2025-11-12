@@ -1,3 +1,5 @@
+
+
 .splash-screen {
   height: 100vh;
   width: 100%;
@@ -7,6 +9,7 @@
   align-items: center;
   flex-direction: column;
   overflow: hidden;
+  padding: 0 20px; /* add some padding for small screens */
 }
 
 .splash-content {
@@ -49,4 +52,34 @@
 @keyframes fadeIn {
   from { opacity: 0; transform: translateY(10px); }
   to { opacity: 1; transform: translateY(0); }
+}
+
+/* -------- Mobile responsiveness -------- */
+@media (max-width: 768px) {
+  .splash-title {
+    font-size: 3rem; /* smaller title on mobile */
+    letter-spacing: 2px;
+  }
+
+  .splash-subtitle {
+    font-size: 1rem; /* smaller subtitle */
+  }
+
+  .progress-bar {
+    width: 150px; /* smaller progress bar */
+  }
+}
+
+@media (max-width: 480px) {
+  .splash-title {
+    font-size: 2.2rem; /* very small screens */
+  }
+
+  .splash-subtitle {
+    font-size: 0.9rem;
+  }
+
+  .progress-bar {
+    width: 120px;
+  }
 }
