@@ -1,0 +1,105 @@
+/* Footer (full-bleed) */
+.site-footer {
+  background-color: #0d0d0d;
+  color: #ccc;
+  text-align: center;
+  padding: 48px 20px;
+  box-sizing: border-box;
+
+  width: 100vw;
+  position: relative;
+  left: 50%;
+  right: 50%;
+  margin-left: -50vw;
+  margin-right: -50vw;
+
+  border-top: 1px solid rgba(255, 255, 255, 0.04);
+  margin-top: 40px;
+  font-family: "Poppins", sans-serif;
+}
+
+.footer-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  gap: 24px;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 20px;
+  box-sizing: border-box;
+}
+
+.footer-left .logo {
+  color: #fff;
+  font-size: 1.6rem;
+  font-weight: 700;
+  text-shadow: 0 0 10px #b58aff;
+  margin: 0;
+}
+
+.footer-left .subtitle {
+  color: #aaa;
+  font-size: 0.9rem;
+  margin: 6px 0 0;
+}
+
+/* navigation */
+.footer-nav a {
+  color: #ccc;
+  text-decoration: none;
+  margin: 0 12px;
+  transition: color 0.2s ease;
+}
+
+.footer-nav a:hover {
+  color: #b58aff;
+}
+
+/* icons */
+.footer-icons {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.icon-btn {
+  color: #ccc;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 8px;
+  padding: 8px;
+  display: inline-grid;
+  place-items: center;
+  background: transparent;
+  cursor: pointer;
+  overflow: hidden;
+}
+
+.icon-btn svg {
+  width: 24px;
+  height: 24px;
+  transition: all 0.2s ease;
+  display: block;
+}
+
+/* bottom line */
+.footer-bottom {
+  color: #aaa;
+  font-size: 0.9rem;
+  margin-top: 18px;
+}
+
+.footer-bottom .heart {
+  color: #ff6b81;
+}
+
+/* responsive */
+@media (max-width: 720px) {
+  .footer-inner {
+    flex-direction: column;
+    gap: 12px;
+    text-align: center;
+  }
+  .footer-nav {
+    order: 3;
+  }
+}

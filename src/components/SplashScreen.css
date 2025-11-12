@@ -1,0 +1,52 @@
+.splash-screen {
+  height: 100vh;
+  width: 100%;
+  background: linear-gradient(135deg, #140024, #220047);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.splash-content {
+  text-align: center;
+}
+
+.splash-title {
+  font-size: 5rem;
+  font-weight: 800;
+  color: #fff;
+  letter-spacing: 4px;
+  text-shadow: 0 0 25px #a86cff, 0 0 50px #8b44ff;
+  margin-bottom: 8px;
+  animation: fadeIn 1.5s ease;
+}
+
+.splash-subtitle {
+  color: #b7a0ff;
+  font-size: 1.2rem;
+  letter-spacing: 2px;
+  margin-bottom: 20px;
+  animation: fadeIn 2s ease;
+}
+
+.progress-bar {
+  width: 200px;
+  height: 3px;
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 10px;
+  overflow: hidden;
+  margin: 0 auto;
+}
+
+.progress {
+  height: 100%;
+  background: linear-gradient(90deg, #a86cff, #d7b6ff);
+  transition: width 0.1s linear;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
